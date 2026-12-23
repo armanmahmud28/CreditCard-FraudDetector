@@ -1,6 +1,5 @@
 # Credit Card Fraud Detector
 
-A student Machine Learning project that detects fraudulent credit card transactions in a **highly imbalanced** dataset (only 0.17 % fraud) using **Python** and **scikit-learn**.
 
 The project's main lesson: **accuracy is misleading** on imbalanced data. A model that never detects any fraud still scores 99.83 % accuracy. The project shows how to evaluate fraud models properly with precision, recall, F1, Average Precision and threshold analysis, and compares class weighting, random undersampling and SMOTE.
 
@@ -28,7 +27,7 @@ The project's main lesson: **accuracy is misleading** on imbalanced data. A mode
 ## 1. Project objectives
 
 - Explore a real, imbalanced dataset (EDA).
-- Preprocess it **without data leakage**: stratified split, and scaling fitted on training data only.
+- Preprocess it **without data leakage**: stratified split and scaling fitted on training data only.
 - Build a **baseline** and show why accuracy fails on imbalanced data.
 - Train **Logistic Regression** and **Random Forest** classifiers.
 - Handle imbalance with **`class_weight='balanced'`**, **random undersampling** and **SMOTE**.
